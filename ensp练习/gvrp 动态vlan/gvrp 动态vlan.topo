@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="9CCFADBC-8272-4ef6-95C5-9795AAD2EB75" name="A" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-B5-1C-3D" com_port="2001" bootmode="0" cx="207.362869" cy="317.054810" edit_left="234" edit_top="371">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="2CD88F85-1392-4f75-A54E-A08C46026DF5" name="C" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-2B-10-B8" com_port="2000" bootmode="0" cx="325.319275" cy="172.802399" edit_left="352" edit_top="226">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="9B32014D-B963-4e08-8798-1245B63B08F7" name="PC1" poe="0" model="PC" settings=" -simpc_ip 1.1.100.1  -simpc_mask 255.255.255.0  -simpc_gateway 0.0.0.0  -simpc_mac 54-89-98-D7-4C-A5  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-D7-4C-A5" com_port="0" bootmode="0" cx="108.634102" cy="443.762543" edit_left="135" edit_top="497">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="6582C8DF-CF70-4f09-937A-547305C1C1AC" name="B" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-A3-7F-9B" com_port="2002" bootmode="0" cx="423.027008" cy="323.340332" edit_left="450" edit_top="377">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="309A0BED-DC62-4035-BD17-3FACD522F676" name="PC2" poe="0" model="PC" settings=" -simpc_ip 1.1.100.2  -simpc_mask 255.255.255.0  -simpc_gateway 0.0.0.0  -simpc_mac 54-89-98-F2-10-76  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-F2-10-76" com_port="0" bootmode="0" cx="473.571716" cy="457.809875" edit_left="500" edit_top="511">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="2CD88F85-1392-4f75-A54E-A08C46026DF5" destDeviceID="9CCFADBC-8272-4ef6-95C5-9795AAD2EB75">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="324.742554" srcBoundRect_Y="232.494324" srcOffset_X="-52.000000" srcOffset_Y="-8.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="261.257446" tarBoundRect_Y="310.505676" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="2CD88F85-1392-4f75-A54E-A08C46026DF5" destDeviceID="6582C8DF-CF70-4f09-937A-547305C1C1AC">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="375.509338" srcBoundRect_Y="235.223587" srcOffset_X="12.000000" srcOffset_Y="-8.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="426.490662" tarBoundRect_Y="313.776428" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="9B32014D-B963-4e08-8798-1245B63B08F7" destDeviceID="9CCFADBC-8272-4ef6-95C5-9795AAD2EB75">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="161.679855" srcBoundRect_Y="436.043823" srcOffset_X="0.000000" srcOffset_Y="1.000000" tarIndex="1" tarBoundRectIsMoved="0" tarBoundRect_X="207.320145" tarBoundRect_Y="377.956177" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="309A0BED-DC62-4035-BD17-3FACD522F676" destDeviceID="6582C8DF-CF70-4f09-937A-547305C1C1AC">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="0" srcBoundRect_X="484.903351" srcBoundRect_Y="443.541016" srcOffset_X="0.000000" srcOffset_Y="0.000000" tarIndex="1" tarBoundRectIsMoved="0" tarBoundRect_X="465.096649" tarBoundRect_Y="390.458984" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips>
+        <txttip left="64" top="98" right="235" bottom="117" content="gvrp通用vlan注册协议" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="293" top="356" right="422" bottom="375" content="vlan 100 - 1000" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="297" top="144" right="401" bottom="163" content="无需配置vlan" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="542" top="132" right="854" bottom="254" content="A、B&#x0D;&#x0A;vlan batch 100 to 1000&#x0D;&#x0A;gvrp&#x0D;&#x0A;int g0/0/1&#x0D;&#x0A;port link-type trunk&#x0D;&#x0A;port trunk allow-pass vlan 1 to 4094&#x0D;&#x0A;gvrp" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="544" top="290" right="856" bottom="480" content="C&#x0D;&#x0A;gvrp&#x0D;&#x0A;int g0/0/1 &#x0D;&#x0A;port link-type trunk&#x0D;&#x0A;port trunk allow-pass vlan 1 to 4094&#x0D;&#x0A;gvrp&#x0D;&#x0A;&#x0D;&#x0A;int g0/0/2&#x0D;&#x0A;port limk-type trunk&#x0D;&#x0A;port trunk allow-pass vlan 1 to 4094&#x0D;&#x0A;gcrp" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="113" top="528" right="184" bottom="547" content="vlan 100" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="472" top="541" right="543" bottom="560" content="vlan 100" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+    </txttips>
+</topo>

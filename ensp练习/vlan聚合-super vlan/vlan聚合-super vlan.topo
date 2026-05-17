@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="1485E3CD-23D1-4b6e-8D65-F82C3A17D900" name="PC4" poe="0" model="PC" settings=" -simpc_ip 1.1.1.5  -simpc_mask 255.255.255.0  -simpc_gateway 1.1.1.10  -simpc_mac 54-89-98-7D-5C-4F  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-7D-5C-4F" com_port="0" bootmode="0" cx="551.465027" cy="410.969177" edit_left="578" edit_top="464">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="00755C96-F4DF-4945-B168-FEE6E7E866B0" name="PC3" poe="0" model="PC" settings=" -simpc_ip 1.1.1.4  -simpc_mask 255.255.255.0  -simpc_gateway 1.1.1.10  -simpc_mac 54-89-98-5C-03-B0  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-5C-03-B0" com_port="0" bootmode="0" cx="364.175781" cy="415.233643" edit_left="391" edit_top="469">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="EFE89542-7D02-481c-913C-41CD8B03B442" name="PC2" poe="0" model="PC" settings=" -simpc_ip 1.1.1.3  -simpc_mask 255.255.255.0  -simpc_gateway 1.1.1.10  -simpc_mac 54-89-98-A2-80-12  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-A2-80-12" com_port="0" bootmode="0" cx="191.553711" cy="404.963898" edit_left="218" edit_top="458">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="8209897E-6813-4ede-A4F9-5A460162785E" name="PC1" poe="0" model="PC" settings=" -simpc_ip 1.1.1.2  -simpc_mask 255.255.255.0  -simpc_gateway 1.1.1.10  -simpc_mac 54-89-98-4C-12-B0  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 0  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 0  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-4C-12-B0" com_port="0" bootmode="0" cx="46.581516" cy="397.445496" edit_left="73" edit_top="451">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="2312C0B8-7C9B-4405-AC38-7F70241F80A4" name="SW" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-75-57-DA" com_port="2000" bootmode="0" cx="308.541687" cy="124.972191" edit_left="332" edit_top="107">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="2312C0B8-7C9B-4405-AC38-7F70241F80A4" destDeviceID="8209897E-6813-4ede-A4F9-5A460162785E">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="305.098633" srcBoundRect_Y="182.156784" srcOffset_X="-90.000000" srcOffset_Y="-6.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="102.901382" tarBoundRect_Y="392.843231" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="2312C0B8-7C9B-4405-AC38-7F70241F80A4" destDeviceID="EFE89542-7D02-481c-913C-41CD8B03B442">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="318.350464" srcBoundRect_Y="190.845078" srcOffset_X="-26.000000" srcOffset_Y="28.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="234.649551" tarBoundRect_Y="391.154938" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="2312C0B8-7C9B-4405-AC38-7F70241F80A4" destDeviceID="00755C96-F4DF-4945-B168-FEE6E7E866B0">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="343.160553" srcBoundRect_Y="193.405701" srcOffset_X="-22.000000" srcOffset_Y="11.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="382.839447" tarBoundRect_Y="399.594299" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="2312C0B8-7C9B-4405-AC38-7F70241F80A4" destDeviceID="1485E3CD-23D1-4b6e-8D65-F82C3A17D900">
+            <interfacePair lineName="Copper" srcIndex="3" srcBoundRectIsMoved="1" srcBoundRect_X="362.961212" srcBoundRect_Y="183.909088" srcOffset_X="14.000000" srcOffset_Y="-3.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="550.038757" tarBoundRect_Y="404.090912" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips>
+        <txttip left="571" top="15" right="891" bottom="274" content="vlan聚合，super vlan&#x0D;&#x0A;&#x0D;&#x0A;sys&#x0D;&#x0A;sysname SW&#x0D;&#x0A;vlan batch 2 to 5 10&#x0D;&#x0A;vlan 10 &#x0D;&#x0A;aggregate-vlan &#x0D;&#x0A;access-vlan 2 to 5&#x0D;&#x0A;//将vlan加入super vlan&#x0D;&#x0A;&#x0D;&#x0A;int vlanif 10&#x0D;&#x0A;ip add 1.1.1.10 24&#x0D;&#x0A;arp-proxy inter-sub-vlan-proxy enable&#x0D;&#x0A;//使能 vlan 间 arp&#x0D;&#x0A;代理功能" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="42" top="482" right="96" bottom="501" content="vlan 2" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="192" top="483" right="246" bottom="502" content="vlan 3" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="362" top="485" right="416" bottom="504" content="vlan 4" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="563" top="492" right="617" bottom="511" content="vlan 5" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="53" top="526" right="116" bottom="545" content="1.1.1.2" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="199" top="530" right="262" bottom="549" content="1.1.1.3" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="316" top="77" right="387" bottom="96" content="1.1.1.10" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="361" top="522" right="424" bottom="541" content="1.1.1.4" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="564" top="522" right="618" bottom="541" content="1.1.15" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="581" top="303" right="826" bottom="339" content="不同的vlan 属于 同一个子网，&#x0D;&#x0A;避免ip地址的浪费" fontname="Consolas" fontstyle="0" editsize="110" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+    </txttips>
+</topo>
